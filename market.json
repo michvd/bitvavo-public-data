@@ -1,108 +1,108 @@
 {
-  "generated_at": "2026-12-09T16:44:11.989605+00:00",
+  "generated_at": "2026-12-09T16:45:12.357190+00:00",
   "market": "XRP-EUR",
   "price": 0.75008,
   "ticker_24h": {
     "market": "XRP-EUR",
-    "last": 0.75005,
-    "open": 0.72252,
+    "last": 0.75027,
+    "open": 0.72362,
     "high": 0.76709,
     "low": 0.71751,
-    "volume": 29098182.238364,
-    "volume_quote": 21535237.233176444,
-    "bid": 0.75009,
-    "ask": 0.7501,
-    "change_pct": 3.810275148092778
+    "volume": 28988848.079442,
+    "volume_quote": 21456577.24640152,
+    "bid": 0.7504,
+    "ask": 0.75048,
+    "change_pct": 3.6828722257538415
   },
   "spread": {
-    "bid": 0.75018,
-    "ask": 0.75024,
-    "spread": 6.0000000000060005e-05,
-    "spread_pct": 0.00799776062703243
+    "bid": 0.7505,
+    "ask": 0.75051,
+    "spread": 1.0000000000065512e-05,
+    "spread_pct": 0.0013324361596612298
   },
   "orderbook": {
     "bids": [
       {
-        "price": 0.75018,
-        "amount": 745.24795
+        "price": 0.7505,
+        "amount": 1417.025371
       },
       {
-        "price": 0.75017,
-        "amount": 54157.22147
+        "price": 0.75049,
+        "amount": 3676.055254
       },
       {
-        "price": 0.75014,
-        "amount": 3677.853203
+        "price": 0.75048,
+        "amount": 752.073056
       },
       {
-        "price": 0.75013,
-        "amount": 705.211097
+        "price": 0.75045,
+        "amount": 22890.615348
       },
       {
-        "price": 0.75012,
-        "amount": 9194.86328
+        "price": 0.75044,
+        "amount": 53411.435812
       },
       {
-        "price": 0.75008,
-        "amount": 22947.608094
+        "price": 0.75043,
+        "amount": 9190.905728
       },
       {
-        "price": 0.75007,
-        "amount": 53544.418886
+        "price": 0.75038,
+        "amount": 704.976145
       },
       {
-        "price": 0.74998,
-        "amount": 18393.008525
+        "price": 0.75036,
+        "amount": 612.943719
       },
       {
-        "price": 0.74997,
-        "amount": 53544.418886
+        "price": 0.75035,
+        "amount": 53411.435812
       },
       {
-        "price": 0.74995,
-        "amount": 1226.270971
+        "price": 0.75034,
+        "amount": 1065.909871
       }
     ],
     "asks": [
       {
-        "price": 0.75024,
-        "amount": 4382.491082
-      },
-      {
-        "price": 0.75027,
-        "amount": 787.096456
-      },
-      {
-        "price": 0.75029,
-        "amount": 612.802584
-      },
-      {
-        "price": 0.75034,
-        "amount": 9192.221042
-      },
-      {
-        "price": 0.75036,
-        "amount": 23276.672521
-      },
-      {
-        "price": 0.75037,
-        "amount": 54145.598095
-      },
-      {
-        "price": 0.75043,
-        "amount": 166.624468
-      },
-      {
-        "price": 0.75044,
-        "amount": 725.665267
-      },
-      {
         "price": 0.75051,
-        "amount": 50246.092092
+        "amount": 496.03311
       },
       {
-        "price": 0.75052,
-        "amount": 54645.203684
+        "price": 0.7506,
+        "amount": 612.943719
+      },
+      {
+        "price": 0.75061,
+        "amount": 770.390846
+      },
+      {
+        "price": 0.75063,
+        "amount": 3675.464905
+      },
+      {
+        "price": 0.75068,
+        "amount": 26738.971512
+      },
+      {
+        "price": 0.75069,
+        "amount": 64083.097552
+      },
+      {
+        "price": 0.75079,
+        "amount": 73268.356886
+      },
+      {
+        "price": 0.75082,
+        "amount": 31873.073437
+      },
+      {
+        "price": 0.75083,
+        "amount": 14896.476371
+      },
+      {
+        "price": 0.75087,
+        "amount": 54895.203597
       }
     ]
   },
@@ -110,34 +110,26 @@
     "5m": {
       "summary": {
         "count": 120,
-        "lookback_open": 0.72297,
-        "last_close": 0.75064,
+        "lookback_open": 0.72155,
+        "last_close": 0.75042,
         "lookback_high": 0.76709,
         "lookback_low": 0.72127,
-        "lookback_volume": 15992559.666389,
-        "lookback_move_pct": 3.8272680747472254,
-        "last_candle_move_pct": 0.006661426344600763,
-        "last_closed_timestamp": 1796834100000
+        "lookback_volume": 16017792.598003,
+        "lookback_move_pct": 4.001108724274127,
+        "last_candle_move_pct": -0.08920369063628586,
+        "last_closed_timestamp": 1796834400000
       },
       "analysis": {
-        "price": 0.75064,
-        "last_high": 0.75097,
-        "last_low": 0.74967,
-        "ema20": 0.7544352986422503,
-        "ema50": 0.7505292935899587,
-        "rsi14": 41.01299419535349,
-        "volume_ratio": 0.5654410759868227,
-        "last_closed_timestamp": 1796834100000
+        "price": 0.75042,
+        "last_high": 0.75154,
+        "last_low": 0.74939,
+        "ema20": 0.7540529069008994,
+        "ema50": 0.7505351159086684,
+        "rsi14": 40.50895632099053,
+        "volume_ratio": 0.49136360534242596,
+        "last_closed_timestamp": 1796834400000
       },
       "recent_candles": [
-        {
-          "timestamp": 1796831400000,
-          "open": 0.75963,
-          "high": 0.76158,
-          "low": 0.75873,
-          "close": 0.75881,
-          "volume": 116491.259306
-        },
         {
           "timestamp": 1796831700000,
           "open": 0.75844,
@@ -209,40 +201,40 @@
           "low": 0.74967,
           "close": 0.75064,
           "volume": 142420.86744
+        },
+        {
+          "timestamp": 1796834400000,
+          "open": 0.75109,
+          "high": 0.75154,
+          "low": 0.74939,
+          "close": 0.75042,
+          "volume": 101796.130351
         }
       ]
     },
     "15m": {
       "summary": {
         "count": 120,
-        "lookback_open": 0.73046,
-        "last_close": 0.75153,
+        "lookback_open": 0.72924,
+        "last_close": 0.75042,
         "lookback_high": 0.76709,
         "lookback_low": 0.71751,
-        "lookback_volume": 38270300.85263,
-        "lookback_move_pct": 2.8844837499657716,
-        "last_candle_move_pct": -0.13553916683277656,
-        "last_closed_timestamp": 1796832900000
+        "lookback_volume": 38668577.022637,
+        "lookback_move_pct": 2.904393615270684,
+        "last_candle_move_pct": -0.19152501795547394,
+        "last_closed_timestamp": 1796833800000
       },
       "analysis": {
-        "price": 0.75153,
-        "last_high": 0.75459,
-        "last_low": 0.75042,
-        "ema20": 0.7487824232588235,
-        "ema50": 0.7407636526632427,
-        "rsi14": 57.33307683398785,
-        "volume_ratio": 0.6654626038581664,
-        "last_closed_timestamp": 1796832900000
+        "price": 0.75042,
+        "last_high": 0.75329,
+        "last_low": 0.74939,
+        "ema20": 0.7489384194349931,
+        "ema50": 0.7411474526768765,
+        "rsi14": 55.63501705638904,
+        "volume_ratio": 0.7877905988970921,
+        "last_closed_timestamp": 1796833800000
       },
       "recent_candles": [
-        {
-          "timestamp": 1796824800000,
-          "open": 0.74042,
-          "high": 0.74391,
-          "low": 0.73955,
-          "close": 0.74367,
-          "volume": 260888.789382
-        },
         {
           "timestamp": 1796825700000,
           "open": 0.74389,
@@ -314,6 +306,14 @@
           "low": 0.75042,
           "close": 0.75153,
           "volume": 372250.901479
+        },
+        {
+          "timestamp": 1796833800000,
+          "open": 0.75186,
+          "high": 0.75329,
+          "low": 0.74939,
+          "close": 0.75042,
+          "volume": 452283.252849
         }
       ]
     },
